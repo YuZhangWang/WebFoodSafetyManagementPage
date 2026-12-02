@@ -30,7 +30,7 @@
 | 原始目录 | `JS/08FoodSafetyManagementPage` |
 | 早期聚合仓库 | [`JS-Demo`](https://github.com/YuZhangWang/JS-Demo) |
 | 独立仓库 | [`WebFoodSafetyManagementPage`](https://github.com/YuZhangWang/WebFoodSafetyManagementPage) |
-| 配套博客 | [食品安全管理页面](https://yuzhang.wang/project-web-food-safety-management-page/) |
+| 配套博客 | [食品安全管理页面](https://yuzhang.wang/317-web-food-safety-management-page/) |
 
 ## 目录结构
 
@@ -135,7 +135,7 @@ py -3 -m http.server 8000
 
 ## 相关文章
 
-- 博客文章：[食品安全管理页面](https://yuzhang.wang/project-web-food-safety-management-page/)
+- 博客文章：[食品安全管理页面](https://yuzhang.wang/317-web-food-safety-management-page/)
 - GitHub 仓库：[WebFoodSafetyManagementPage](https://github.com/YuZhangWang/WebFoodSafetyManagementPage)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
